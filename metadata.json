@@ -1,0 +1,6 @@
+{
+  "name": "FasCap Web3 3D Crypto Market Intelligence",
+  "description": "FasCap (For And Seek Capitalization) is a premium Web3 3D Cryptocurrency Market Platform featuring interactive 3D visualizations, live market intelligence for 10,000+ coins, smart portfolio trackers, AI-driven recommendations (BUY/SELL/HOLD), and a real-time automated news aggregator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
